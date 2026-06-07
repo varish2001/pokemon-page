@@ -2,6 +2,8 @@
 
 A responsive Pokémon-themed landing page built using **HTML5** and **CSS3**. This project was created to practice CSS positioning concepts such as `position: relative` and `position: absolute` while recreating a modern UI design.
 
+Vercel Live - https://pokemon-page-theta.vercel.app/
+
 ---
 
 ##  Project Overview
@@ -88,6 +90,7 @@ Through this project, I learned how to:
 ---
 
 ##  Project Preview
+
 
 The page includes:
 
